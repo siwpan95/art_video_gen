@@ -7,3 +7,6 @@ opencv-python
 Pillow
 sounddevice
 torch
+
+# allin-repocheck-r6-fix (2026-11-15)
+cryptography
