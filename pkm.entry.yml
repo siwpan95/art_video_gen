@@ -1,0 +1,12 @@
+# 知识资产声明 —— art_video_gen 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: art_video_gen
+role: 元胞自动机 + 粒子系统生成随机艺术视频，程序化合成音频，ffmpeg 合并。
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
